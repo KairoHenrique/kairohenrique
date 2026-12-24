@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=BD93F9&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=120&lines=%F0%9F%91%8B+Hey%2C+I'm+Kairo+Henrique!;Computer+Engineering+%7C+UFCI%2FMG+6th+Semester;Full-Stack+Developer+%7C+Game+Dev+Studio+Vessel" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=BD93F9&center=true&vCenter=true&multiline=true&repeat=true&width=920&height=120&lines=%F0%9F%91%8B+Hey%2C+I'm+Kairo+Henrique!;Computer+Engineering+%7C+UEMG+Divin%C3%B3polis+6th+Semester;Full-Stack+Developer+%7C+Game+Dev+Studio+Vessel" alt="Typing SVG" />
 </h1>
 
 <p align="center">
@@ -29,7 +29,7 @@
 ## 🧑‍💻 About Me
 
 - 🌐 **Portfolio:** [kairo-wine.vercel.app](https://kairo-wine.vercel.app)
-- 🎓 **Education:** Computer Engineering | UFCI/MG (6th Semester)
+- 🎓 **Education:** Computer Engineering | UEMG – Divinópolis (6th Semester)
 - 💼 **Roles:** Full-Stack Developer • Game Dev Studio Vessel • Robotics & Programming Teacher (HZN Labs)
 - 🗣️ **Languages:** Portuguese (Native) • English (Intermediate) • Spanish (Intermediate)
 
@@ -251,7 +251,7 @@
 ## 🎓 Experience & Education
 
 ```
-🎓 Computer Engineering · UFCI/MG (2024–2029 | 6th Semester)
+🎓 Computer Engineering · UEMG Divinópolis (2024–2029 | 6th Semester)
 🧑‍🏫 Intern · HZN Labs (Robotics & Programming teacher + software, 2026)
 🎓 Santander Bootcamp | Fullstack Developer · DIO (125h, Sep 2026)
 🏥 Scrum Master & Full-Stack · HealthBridge (2026, complete)
