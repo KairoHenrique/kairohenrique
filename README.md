@@ -1,3 +1,5 @@
+<p align="center"><a href="README.pt-BR.md">🇧🇷 Português</a> · <b>🇺🇸 English</b> · <a href="README.es.md">🇪🇸 Español</a></p>
+
 <h1 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=BD93F9&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=120&lines=%F0%9F%91%8B+Hey%2C+I'm+Kairo+Henrique!;Computer+Engineering+%7C+UEMG+Divin%C3%B3polis;Full-Stack+Developer+%7C+Game+Dev+Studio+Vessel" alt="Typing SVG" />
 </h1>
