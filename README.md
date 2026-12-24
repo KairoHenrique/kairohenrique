@@ -37,6 +37,8 @@
 - 🎓 Completed **Santander Bootcamp | Fullstack Developer** (DIO, 125h) with Spring Boot, Spring Cloud and Angular
 - 📚 Built **Acme Hub**, academic planner SaaS with SIGAA sync for UFCI/MG ([live](https://acmehub.com.br))
 - 🎲 Built **MimicDice VTT**, self-hosted RPG virtual tabletop: desktop app for the GM, players in the browser, Foundry VTT compatible ([download](https://github.com/KairoHenrique/MimicDice-VTT/releases/latest))
+- 🏋️ Built **Vcad**, offline-first Android fitness, diet, bioimpedance & coaching app (React Native + Expo + SQLite) ([releases](https://github.com/KairoHenrique/vcad/releases))
+- 🎨 Built **KURIO**, NFT marketplace frontend challenge in React + TypeScript + Vite with MSW, Socket.IO real-time updates & E2E tests ([live](https://kurio-coral.vercel.app))
 - ✈️ Developing **Easy Trip**, travel & local hangouts app (React Native + Expo + Fastify + Supabase): AI itineraries, Night Radar, maps, PDF, cloud sync, Coolors themes
 - 🏥 Developing **SEMUSA**, health indicators dashboard (React + Vite + Recharts) for public-health metrics
 - 🎮 Developing **Whispers of the Mind**, a 2D Metroidvania at Studio Vessel
@@ -95,10 +97,10 @@
 | Category | Technologies |
 |----------|-------------|
 | **Languages** | C, C++, Python, Java, Lua, JavaScript, TypeScript, HTML, CSS, Bash, LaTeX |
-| **Front-End & Mobile** | React, React Native, Expo, Next.js, Angular, Vite, Jinja2 |
-| **Back-End & Data** | Spring Boot, Spring Cloud, FastAPI, Fastify, Node.js, SQLAlchemy, Supabase, PostgreSQL, H2, SQLite |
+| **Front-End & Mobile** | React, React Native, Expo, Next.js, Angular, Vite, Electron, PixiJS, Jinja2 |
+| **Back-End & Data** | Spring Boot, Spring Cloud, FastAPI, Fastify, Node.js, Socket.IO, SQLAlchemy, Supabase, PostgreSQL, H2, SQLite |
 | **Game Dev** | Godot (GDScript), GameMaker (GML), TIC-80 (Lua), Robotics |
-| **IA & Automation** | Gemini, OpenAI, Ollama, Playwright, Google Places, Recharts |
+| **IA & Automation** | Gemini, OpenAI, Ollama, Playwright, MSW, Google Places, Recharts |
 | **Tools** | Git, GitHub, Linux, Docker, Maven, Zod, Figma, Railway, VS Code |
 
 </details>
@@ -211,6 +213,47 @@
         <img src="https://img.shields.io/badge/PixiJS-E72264?style=flat-square" alt="PixiJS"/>
         <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO"/>
         <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"/>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🏋️ Vcad</h3>
+      <p align="center">
+        <a href="https://github.com/KairoHenrique/vcad/releases" target="_blank">
+          <img src="https://img.shields.io/badge/Android-APK-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android"/>
+        </a>
+        &nbsp;
+        <a href="https://github.com/KairoHenrique/vcad" target="_blank">
+          <img src="https://img.shields.io/badge/Repo-vcad-100000?style=flat-square&logo=github" alt="Repo"/>
+        </a>
+      </p>
+      <p><b>Offline-first Android fitness, diet & bioimpedance app.</b> Workout tracking, nutrition plans, body composition history, <b>Seu Coach</b> insights, and automatic updates in a monochrome UI backed by local SQLite.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native"/>
+        <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo"/>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🎨 KURIO</h3>
+      <p align="center">
+        <a href="https://kurio-coral.vercel.app" target="_blank">
+          <img src="https://img.shields.io/badge/Live-kurio--coral.vercel.app-0A66C2?style=flat-square" alt="Live"/>
+        </a>
+        &nbsp;
+        <a href="https://github.com/KairoHenrique/kurio" target="_blank">
+          <img src="https://img.shields.io/badge/Repo-kurio-100000?style=flat-square&logo=github" alt="Repo"/>
+        </a>
+      </p>
+      <p><b>NFT Marketplace frontend challenge (Jungle Gaming).</b> URL-synced catalog filters, idempotent checkout & coupons, real-time Socket.IO price/availability updates, MSW network mocking, Playwright E2E tests and Lighthouse audits.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"/>
+        <img src="https://img.shields.io/badge/MSW-FF6A33?style=flat-square" alt="MSW"/>
+        <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO"/>
       </p>
     </td>
   </tr>
